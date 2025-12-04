@@ -1,16 +1,36 @@
-## Hi there 👋
+👋 Hi, I'm Rafeh Attari
 
-<!--
-**mrafehattari-data/mrafehattari-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Data Analyst passionate about turning data into meaningful insights through dashboards, visualizations, and SQL analysis.
 
-Here are some ideas to get you started:
+🔧 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Power BI
+
+SQL (PostgreSQL)
+
+Excel
+
+DAX
+
+Data Modeling
+
+Data Cleaning
+
+Dashboard Design
+
+📊 My Portfolio Projects
+
+Power BI — E-Commerce Sales Dashboard
+Interactive dashboard with KPIs, trends, segmentation, and Top 10 products.
+
+SQL — HR Analytics Project
+Explores salary, tenure, department trends, and workforce insights.
+
+Excel — Sales Analytics Dashboard
+KPIs, PivotTables, charts, and interactive slicers.
+
+🔗 Connect with me
+
+LinkedIn: <https://www.linkedin.com/in/muhammad-rafeh-attari-45106b3a0/?trk=opento_sprofile_details>
+
+Portfolio Repo: <https://github.com/mrafehattari-data/data-analytics-portfolio>
